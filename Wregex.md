@@ -11,7 +11,7 @@ URL: http://bioinformatics.oxfordjournals.org/content/30/9/1220
 Wregex (weighted regular expression) offers a new approach for amino acid motif searching. Wregex combines a regular expression with an optional Position-Specific Scoring Matrix (PSSM). The regular expression is used to obtain a candidate list matching the desired conditions, and the PSSM is used for computing a score that can be used to select the most promising of those candidates.
 
 # Online use
-For online use and the user manual, please go to the official Wregex website http://wregex.ehubio.es.
+For online use and the user manual, please go to the official Wregex website http://ehubio.ehu.eus/wregex.
 
 # Local installation
 You can download the compiled wregex.war file and copy/extract it to webapps in your Apache Tomcat 7 home directory, or you can checkout the source code from the SVN repository and compile your customized version.
