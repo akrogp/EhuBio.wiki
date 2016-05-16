@@ -14,7 +14,7 @@ Wregex (weighted regular expression) offers a new approach for amino acid motif 
 For online use and the user manual, please go to the official Wregex website http://ehubio.ehu.eus/wregex.
 
 # Local installation
-You can download the compiled wregex.war file and copy/extract it to webapps in your Apache Tomcat 7 home directory, or you can checkout the source code from the SVN repository and compile your customized version.
+You can download the compiled [wregex.war](http://ehubio.ehu.eus/static/wregex.war) file and copy/extract it to webapps in your Apache Tomcat 7 home directory, or you can checkout the source code from the SVN repository and compile your customized version.
 
 In any case you probably want to relax the default Wregex limits in WEB-INF/web.xml.
 
